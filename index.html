@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Homepage</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+   
+    <header id="header"> 
+        <div class="container"> 
+            <h1>Matheus Gabriel</h1>
+            <nav>
+                <ul>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#interesses">Interesses</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="sobre" class="section">
+        <div class="container">
+            <div class="profile">
+                <div class="profile-img">
+                    <img src="profile.jpg" alt="Minha Foto">
+                </div>
+                <div class="profile-text">
+                    <h2>Sobre Mim</h2>
+                    <p>Matheus é apaixonado por filmes de ficção científica e histórias que provocam reflexão, como Clube da Luta. Curioso por natureza, adora explorar novas tecnologias e está sempre em busca de experiências que ampliem sua visão de mundo — seja através de viagens, conversas ou descobertas digitais.</p>
+                    <p>Tenho interesse especial por audiovisual, viagens e soluções digitais que transformem a forma como vivemos e nos comunicamos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="interesses" class="section">
+        <div class="container">
+            <h2>Meus Interesses</h2>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Viagens</h3>
+                    <p>vivenciar diferentes culturas representa uma das formas mais ricas de aprendizado e crescimento pessoa.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Comidas</h3>
+                    <p>A comida é parte fundamental da cultura.Cada prato típico revela costumes, tradições e sabores únicos de uma região. Explorar diferentes culinárias é uma forma de conhecer o mundo através do paladar</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Criação de interfaces intuitivas e atraentes, focadas na experiência do usuário e na usabilidade.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="contato" class="section">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" placeholder="Seu nome">
+                    <span class="error-message" id="nome-error"></span>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="Seu e-mail">
+                    <span class="error-message" id="email-error"></span>
+                </div>
+                <div class="form-group">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" placeholder="Sua mensagem" rows="5"></textarea>
+                    <span class="error-message" id="mensagem-error"></span>
+                </div>
+                <button type="submit" class="btn">Enviar Mensagem</button>
+            </form>
+            <div id="success-message" class="success-message"></div>
+        </div>
+    </section>
+
+   
+    <footer id="footer">
+        <div class="container">
+            <div class="contact-info">
+                <p><i class="fas fa-envelope"></i> matheusgabriel@.com</p>
+                <p><i class="fas fa-phone"></i> (00) 12345-6789</p>
+                <div class="social-links">
+                    <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2023 Minha Homepage. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+   
+    <button id="back-to-top" title="Voltar ao topo"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
